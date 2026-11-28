@@ -1,4 +1,6 @@
-# LP-tight three-item bin packing · 猜想 9.1 的 Lean 4 反证
+# Unbounded Matching Deficit in LP-Tight Three-Item Bin Packing
+
+A Lean 4 refutation of Conjecture 9.1 of Yuan, Teng and Sun.
 
 Yuan、Teng 和 Sun 的猜想 9.1 问，若 $3m$ 个带标号物品的实数赋值总和为零，且零和三元组存在分数完美匹配，能否总选出至少 $m-2$ 个互不相交的非正和三元组？答案是否定的。对每个自然数 $k$，都有满足这些假设的实例，使最大非正匹配的边数 $\nu_{\leq 0}$ 满足 $\nu_{\leq 0}+k<m$。相同数值的物品保留各自的标号；整数匹配可使用严格负和的三元组。[原文第 15 页](https://hexagonmath.org/pdf/2610.00395v1#page=15) · [Lean 定理](Literal91.lean)
 
