@@ -1,0 +1,53 @@
+{
+  "\"LP-Tight Three-Item Bin Packing\"": [
+    {
+      "url": "https://github.com/cxy0714/research-news/blob/d1069bcc0d84020cf6b4f25191b061d761931fc8/docs/daily/2026-10-22.md"
+    },
+    {
+      "url": "https://github.com/cxy0714/research-news/blob/d1069bcc0d84020cf6b4f25191b061d761931fc8/docs/daily/2026-10-23.md"
+    },
+    {
+      "url": "https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/research/solution-status-audit-2026-11-03/lane-a/093.json"
+    },
+    {
+      "url": "https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/research/solution-status-audit-2026-11-03/lane-d/944.json"
+    },
+    {
+      "url": "https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/research/solution-status-audit-2026-11-03/lane-d/snapshot-routing-944-951.json"
+    }
+  ],
+  "\"2610.00395\" \"2611.09447\"": [],
+  "\"nonpositive triples\" \"bin packing\"": [],
+  "\"2611.09447\"": [
+    {
+      "url": "https://github.com/lonePatient/lonePatient.github.io/blob/354f7a3cd6faec281dad4b10008933aaa08e1d95/arxiv/arxiv_papers_2026-11-09.txt"
+    },
+    {
+      "url": "https://github.com/ehijano/rss_fetch/blob/ab5ddb9652733b13a6c66c90f9f2a53af218263b/rss_data/cs.DS/2026-11-09_cs.DS.xml"
+    },
+    {
+      "url": "https://github.com/wang2000star/paper-daily/blob/74324423d040120096948bc9a7d68437f801e597/data/arxiv/seen.json"
+    },
+    {
+      "url": "https://github.com/wang2000star/paper-daily/blob/74324423d040120096948bc9a7d68437f801e597/data/arxiv/2026-11-08.json"
+    },
+    {
+      "url": "https://github.com/wang2000star/paper-daily/blob/74324423d040120096948bc9a7d68437f801e597/reports/arxiv/2026-11-08.md"
+    },
+    {
+      "url": "https://github.com/pkerpedjiev/ski-area-elevations/blob/b08a13f0ca84a463fb7c3dbe11c31ed8f4fc02be/jsons/tiles/14/2378.json"
+    },
+    {
+      "url": "https://github.com/pkerpedjiev/ski-area-elevations/blob/b08a13f0ca84a463fb7c3dbe11c31ed8f4fc02be/jsons/tiles/14/2379.json"
+    },
+    {
+      "url": "https://github.com/smathot/eyenalysis/blob/cd3f38ff48a683b55042047a6630c35423f2b852/experiment1/run/11/noiselogs/1740.csv"
+    },
+    {
+      "url": "https://github.com/Hikoyu/SARS-CoV-2/blob/bf7e279e3309e630d810072121242f495acb4d46/phylogeny/RAxML-NG/DNA/univ/uni/SARS-CoV-2_200414.bootstrap.0.raxml.log"
+    },
+    {
+      "url": "https://github.com/daipengin/research_program/blob/46dc8970ebf7c8af82ab92a4079160a52d98e670/results/simulation3_pco_d_smoke/raw/original_r_1_over_n/n_20/alpha_0.1/pco_d_0039/send_log.csv"
+    }
+  ]
+}

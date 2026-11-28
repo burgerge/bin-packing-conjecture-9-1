@@ -1,0 +1,6 @@
+
+> lake env lean --trust=0 -DwarningAsError=true Conjecture91.lean
+'Bin91.unbounded_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bin91.conjecture91_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit 0

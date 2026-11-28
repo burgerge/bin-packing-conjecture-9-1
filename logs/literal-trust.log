@@ -1,0 +1,5 @@
+> lake env lean --trust=0 -DwarningAsError=true Literal91.lean
+'Bin91.unbounded_matching_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bin91.conjecture91_literal_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit 0

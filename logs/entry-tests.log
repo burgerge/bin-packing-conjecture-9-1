@@ -1,0 +1,4 @@
+
+> lake env lean -DwarningAsError=true SemanticTests.lean
+
+exit 0

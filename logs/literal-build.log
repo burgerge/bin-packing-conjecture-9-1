@@ -1,0 +1,47 @@
+> lake build
+ℹ [1006/1039] Replayed TripleStatement
+info: TripleStatement.lean:82:0: 'Bin91.fractional_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TripleStatement.lean:83:0: 'Bin91.fractional_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1018/1039] Replayed TripleLift
+info: TripleLift.lean:97:0: 'Bin91.lift_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1021/1039] Replayed TripleCount
+info: TripleCount.lean:84:0: 'Bin91.edge_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TripleCount.lean:85:0: 'Bin91.matching_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1022/1039] Replayed TripleRelabel
+info: TripleRelabel.lean:50:0: 'Bin91.standard_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1030/1039] Replayed GridLayout
+info: GridLayout.lean:78:0: 'Bin91.layout_left' depends on axioms: [propext, Quot.sound]
+info: GridLayout.lean:79:0: 'Bin91.layout_right' depends on axioms: [propext, Quot.sound]
+info: GridLayout.lean:80:0: 'Bin91.layout_items' depends on axioms: [propext, Quot.sound]
+info: GridLayout.lean:81:0: 'Bin91.layout_exact' depends on axioms: [propext, Quot.sound]
+ℹ [1031/1039] Replayed GridRoles
+info: GridRoles.lean:87:0: 'Bin91.primary_of_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridRoles.lean:88:0: 'Bin91.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1036/1142] Replayed GridColor
+info: GridColor.lean:89:0: 'Bin91.color_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColor.lean:90:0: 'Bin91.color_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1049/1142] Replayed GridColumn
+info: GridColumn.lean:79:0: 'Bin91.col_row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColumn.lean:80:0: 'Bin91.col_end_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColumn.lean:81:0: 'Bin91.col_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColumn.lean:82:0: 'Bin91.col_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColumn.lean:83:0: 'Bin91.col_idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridColumn.lean:84:0: 'Bin91.count_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1051/1142] Replayed GridDecode
+info: GridDecode.lean:94:0: 'Bin91.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1058/1142] Replayed GridFractional
+info: GridFractional.lean:76:0: 'Bin91.Source.perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1059/1142] Replayed GridTransfer
+info: GridTransfer.lean:44:0: 'Bin91.Source.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8942/8986] Replayed UpstreamData
+info: UpstreamData.lean:65:0: 'Bin91.tight_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UpstreamData.lean:66:0: 'Bin91.integer_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8983/8986] Replayed Conjecture91
+info: Conjecture91.lean:58:0: 'Bin91.unbounded_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Conjecture91.lean:59:0: 'Bin91.conjecture91_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8985/8986] Built Literal91 (20s)
+info: Literal91.lean:40:0: 'Bin91.unbounded_matching_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Literal91.lean:41:0: 'Bin91.conjecture91_literal_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8986 jobs).
+
+exit 0

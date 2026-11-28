@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "引用此形式化证明时，请注明所用版本。"
+type: software
+title: "Unbounded matching deficits in LP-tight three-item bin packing: a Lean 4 refutation of Conjecture 9.1"
+authors:
+  - family-names: "张"
+    given-names: "晨阳"
+version: "1.0.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/burgerge/bin-packing-conjecture-9-1"
+keywords:
+  - bin packing
+  - combinatorial optimization
+  - fractional matching
+  - integrality gap
+  - Lean 4

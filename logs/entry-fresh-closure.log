@@ -1,0 +1,6 @@
+
+> lake env lean --run Replay91.lean
+待重放常量 19125
+内核接受 Bin91.conjecture91_false；依赖公理 [propext, Classical.choice, Quot.sound]
+
+exit 0

@@ -1,0 +1,140 @@
+{
+  "oa_yuan": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AAdditive+Rounding+for+LP-Tight+Three-Item+Bin+Packing&per_page=6",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "oa_dor": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AAdditive+Gap+for+Bin+Packing+with+Three+Items+per+Bin&per_page=6",
+    "http": "200",
+    "error": "",
+    "count": 1,
+    "records": [
+      [
+        "https://openalex.org/W7225634600",
+        "Additive $Ω(\\log^* OPT)$ Gap for Bin Packing with Three Items per Bin",
+        0
+      ]
+    ]
+  },
+  "gh_issue_title": {
+    "url": "https://api.github.com/search/issues?q=%22LP-Tight+Three-Item+Bin+Packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "gh_repo_title": {
+    "url": "https://api.github.com/search/repositories?q=%22LP-Tight+Three-Item+Bin+Packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "zen_title": {
+    "url": "https://zenodo.org/api/records?q=%22LP-Tight+Three-Item+Bin+Packing%22&size=5",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "gh_issue_id": {
+    "url": "https://api.github.com/search/issues?q=%222610.00395%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "gh_repo_id": {
+    "url": "https://api.github.com/search/repositories?q=%222610.00395%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "zen_id": {
+    "url": "https://zenodo.org/api/records?q=%222610.00395%22+%22bin+packing%22&size=5",
+    "http": "200",
+    "error": "",
+    "count": 124,
+    "records": [
+      "Bin Packing Benchmark Dataset",
+      "Interactive Bin Packing Application",
+      "LLM-4-bin-packing",
+      "Generalized Bin Packing Problems",
+      "A Genetic Algorithm for the 2D Bin Packing Problem"
+    ]
+  },
+  "gh_issue_dor": {
+    "url": "https://api.github.com/search/issues?q=%222611.09447%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "gh_repo_dor": {
+    "url": "https://api.github.com/search/repositories?q=%222611.09447%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "zen_dor": {
+    "url": "https://zenodo.org/api/records?q=%222611.09447%22+%22bin+packing%22&size=5",
+    "http": "200",
+    "error": "",
+    "count": 124,
+    "records": [
+      "Bin Packing Benchmark Dataset",
+      "Interactive Bin Packing Application",
+      "LLM-4-bin-packing",
+      "Generalized Bin Packing Problems",
+      "A Genetic Algorithm for the 2D Bin Packing Problem"
+    ]
+  },
+  "gh_issue_sum": {
+    "url": "https://api.github.com/search/issues?q=%22nonpositive+triples%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "gh_repo_sum": {
+    "url": "https://api.github.com/search/repositories?q=%22nonpositive+triples%22+%22bin+packing%22",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  },
+  "zen_sum": {
+    "url": "https://zenodo.org/api/records?q=%22nonpositive+triples%22+%22bin+packing%22&size=5",
+    "http": "200",
+    "error": "",
+    "count": 124,
+    "records": [
+      "Bin Packing Benchmark Dataset",
+      "Interactive Bin Packing Application",
+      "LLM-4-bin-packing",
+      "Generalized Bin Packing Problems",
+      "A Genetic Algorithm for the 2D Bin Packing Problem"
+    ]
+  },
+  "s2_dor": {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.09447/citations?fields=title%2Curl%2Cabstract&limit=40",
+    "http": "429",
+    "error": "",
+    "data": {
+      "message": "Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form",
+      "code": "429"
+    }
+  },
+  "oa_citing_W7225634600": {
+    "url": "https://api.openalex.org/works?filter=cites%3AW7225634600&per_page=40",
+    "http": "200",
+    "error": "",
+    "count": 0,
+    "records": []
+  }
+}
