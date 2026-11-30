@@ -1,4 +1,4 @@
-# Unbounded Matching Deficit in LP-Tight Three-Item Bin Packing
+# Three-Item Bin Packing — Unbounded Matching Deficit and Conjecture 9.1
 
 A Lean 4 refutation of Conjecture 9.1 of Yuan, Teng and Sun.
 
