@@ -1,4 +1,4 @@
-# LP-Tight Three-Item Bin Packing — Conjecture 9.1 Refuted by an Unbounded Matching Deficit
+# LP-Tight Three-Item Bin Packing in Lean 4 — Refuting Conjecture 9.1 via an Unbounded Matching Deficit
 
 English · [简体中文](README.zh-CN.md)
 
